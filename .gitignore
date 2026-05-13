@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+
+# generated datasets and outputs
+face_dataset/
+live_dataset/
+output/
+*.avi
+
+# optional large generated files
+# *.mp4

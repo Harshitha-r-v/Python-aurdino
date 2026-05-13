@@ -1,0 +1,10 @@
+opencv-python
+imutils
+numpy
+scikit-learn
+tensorflow
+keras
+keras-preprocessing
+matplotlib
+Pillow
+pyserial
